@@ -27,3 +27,4 @@ You may register for a new account on the sign up page and proceed to explore th
 2. npm install
 3. npm start
 4. the frontend will now be served at http://localhost:3000
+# Student-registration-application
